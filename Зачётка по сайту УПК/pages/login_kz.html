@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход | X-Katalog</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="header_nav">
+            <div class="logo_and_name">
+                <img src="" alt=""><img class="logo" src="../images/logo 32px.png" alt="">
+                <a class="name_site" href="../index_kz.html"><h1>X-Katalog</h1></a>
+            </div>
+            <div class="search-wrapper">
+                <input class="search_header" placeholder="Өнімді табыңыз" type="search">
+                <button class="button_search"><img src="../images/find.png" alt="Поиск"></button>
+            </div>
+            <a class="link_header" href=""><b>Қажетті тізім</b></a>
+            <a class="link_header" href=""><b>Салыстыру</b></a>
+            <a class="link_header" href="forms_kz.html"><b>Профиль</b></a>
+        </nav>
+    </header>
+    <main>
+        <section class="auth-section">
+            <div class="auth-container">
+                <a href="forms_kz.html" class="back-link">← Таңдау үшін артқа</a>
+                <h2 class="auth-title">Тіркелгіге кіру</h2>
+                <form action="../index_kz.html" method="GET">
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email:</label>
+                        <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="password">Құпия сөз:</label>
+                        <input class="form-input" type="password" id="password" name="password" placeholder="Құпия сөзді енгізіңіз" required>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <input type="checkbox" id="remember" class="form-checkbox">
+                        <label for="remember" class="form-checkbox-label">Мені есте сақтаңыз</label>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="form-btn btn-primary">Кіру</button>
+                        <button type="reset" class="form-btn btn-secondary">Тазалау</button>
+                    </div>
+                    <div class="form-link">
+                        Тіркелгі жоқ па? <a href="register_kz.html">Тіркелу</a><br>
+                        <a href="forgotyourpassword.html" style="font-size: 14px;">Құпия сөзді ұмыттыңыз ба?</a>
+                    </div>
+                </form>
+                <div style="margin-top: 30px; padding: 15px; background: rgba(76, 175, 80, 0.1); border-radius: 8px; text-align: center;">
+                    <p style="margin: 0; color: #666; font-size: 14px;">
+                        <strong>Көрсету үшін:</strong> кез келген деректерді пайдаланыңыз<br>
+                        Кіргеннен кейін басты бетке оралыңыз
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <div class="footer-container">
+            <div class="footer-section_about-us">
+                <h2>Біз туралы</h2>
+                <a class="footer_link" href="">Біздің байланыстар</a>
+                <a class="footer_link" href="">Құпиялылық саясаты</a>
+            </div>
+            <div class="footer-section_other-countries">
+                <h2>Басқа елдер</h2>
+                <a class="footer_link" href="../index_ru.html">Ресей</a>
+                <a class="footer_link" href="../index_by.html">Белaрусь</a>
+            </div>
+        </div>
+        <hr>
+        <div class="copyright">
+            <h4>© 2026 Барлық құқықтар қорғалған.</h4>
+        </div>
+    </footer>
+</body>
+</html>

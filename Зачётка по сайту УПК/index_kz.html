@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-Katalog.kz</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+            <nav class="header_nav">
+                <div class="logo_and_name">
+                    <img src="" alt=""><img class="logo" src="images/logo 32px.png" alt="">
+                    <a class="name_site" href="index_kz.html"><h1>X-Katalog</h1></a>
+                </div>
+                <div class="search-wrapper">
+                    <input class="search_header" placeholder="Өнімді табыңыз" type="search">
+                    <button class="button_search"><img src="images/find.png" alt="Поиск"></button>
+                </div>
+                <a class="link_header" href=""><b>Қажетті тізім</b></a>
+                <a class="link_header" href=""><b>Салыстыру</b></a>
+                <a class="link_header" href="pages/forms_kz.html"><b>Профиль</b></a>
+            </nav>
+    </header>
+    <main>
+        <div class="container"> 
+        <section class="categories-rec">
+                <h2 class="site_section"><b>Танымал Санаттар</b></h2>
+                <div class="categories-container">
+                <div class="categories-block">
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/tvs.webp" alt="Телевизоры"><span class="category-name">Теледидарлар</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px"  src="images/phones.webp" alt="Смартфоны"><span class="category-name">Смартфондар</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px"  src="images/gpus.webp" alt="Видеокарты"><span class="category-name">Графикалық карталар</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/wash.jpg" alt="Стиральные машины"><span class="category-name">Кір жуғыш машиналар</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/ups.webp" alt="ИБП"><span class="category-name">UPS</span></a>
+                </div>
+                <div class="categories-block">
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px"  src="images/cpus.webp" alt="Процессоры"><span class="category-name">Процессорлар</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/motherboard.webp" alt="Материнские платы"><span class="category-name">Аналық платалар</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/laptops.webp" alt="Ноутбуки"><span class="category-name">Ноутбуктер</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/teapot.webp" alt="Чайники"><span class="category-name">Шәйнектер</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/smartwatch.webp" alt="Смарт-часы"><span class="category-name">Ақылды сағат</span></a>
+                </div>
+                </div>
+        </section>
+    </div>
+        <section>
+        <div class="section-title-wrapper">
+        <h2 class="site_section">Қазір танымал</h2>
+                <span class="music-hint" onclick="this.classList.add('hidden');
+                    document.getElementById('musicControls').style.display='flex';
+                    document.getElementById('bgMusic').play();">[click to me]</span>
+                <div class="music-controls" id="musicControls" style="display:none">
+                <button class="music-button" onclick="document.getElementById('bgMusic').play()">▶️</button>
+                <button class="music-button" onclick="document.getElementById('bgMusic').pause()">⏸️</button>
+                <button class="music-button" onclick="document.getElementById('bgMusic').pause(); document.getElementById('bgMusic').currentTime=0;">⏹️</button>
+                <audio id="bgMusic" loop>
+                <source src="music/secret.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+        </div>
+        <div class="carousel">
+        <div class="track">
+            <div class="product">
+                <div class="product-img"><img width="75%" src="images/iphone.webp" alt=""></div>
+                <div class="product-name">iPhone 17 Pro 256GB</div>
+                <div class="product-price">861 899 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/notebook asus.webp" alt=""></div>
+                <div class="product-name">ASUS Vivobook 15.6"</div>
+                <div class="product-price">314 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/tv samsung.jpg" alt=""></div>
+                <div class="product-name">Samsung UE75DU8000UXRU, 75"</div>
+                <div class="product-price">1 351 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="65%" src="images/sony headset.webp" alt=""></div>
+                <div class="product-name">Sony WH-1000XM6</div>
+                <div class="product-price">240 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/lg freeze.webp" alt=""></div>
+                <div class="product-name">LG GA-B509MLSL</div>
+                <div class="product-price">384 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/ps5.webp" alt=""></div>
+                <div class="product-name">PlayStation 5 Slim 1Tb</div>
+                <div class="product-price">359 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/bosch wash.webp" alt=""></div>
+                <div class="product-name">Bosch WAN24200ME</div>
+                <div class="product-price">379 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/apple watch se 4.webp" alt=""></div>
+                <div class="product-name">Apple Watch SE 3 40 mm</div>
+                <div class="product-price">182 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/ipad air m3.webp" alt=""></div>
+                <div class="product-name">Apple iPad Air (M3) Wi-Fi 256Gb</div>
+                <div class="product-price">522 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/kitfort coffee.webp" alt=""></div>
+                <div class="product-name">Kitfort КТ-7374</div>
+                <div class="product-price">331 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="75%" src="images/iphone.webp" alt=""></div>
+                <div class="product-name">iPhone 17 Pro 256GB</div>
+                <div class="product-price">861 899 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/notebook asus.webp" alt=""></div>
+                <div class="product-name">ASUS Vivobook 15.6"</div>
+                <div class="product-price">314 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/tv samsung.jpg" alt=""></div>
+                <div class="product-name">Samsung UE75DU8000UXRU, 75"</div>
+                <div class="product-price">1 351 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="65%" src="images/sony headset.webp" alt=""></div>
+                <div class="product-name">Sony WH-1000XM6</div>
+                <div class="product-price">240 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/lg freeze.webp" alt=""></div>
+                <div class="product-name">LG GA-B509MLSL</div>
+                <div class="product-price">384 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/ps5.webp" alt=""></div>
+                <div class="product-name">PlayStation 5 Slim 1Tb</div>
+                <div class="product-price">359 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/bosch wash.webp" alt=""></div>
+                <div class="product-name">Bosch WAN24200ME</div>
+                <div class="product-price">379 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/apple watch se 4.webp" alt=""></div>
+                <div class="product-name">Apple Watch SE 3 40 mm</div>
+                <div class="product-price">182 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/ipad air m3.webp" alt=""></div>
+                <div class="product-name">Apple iPad Air (M3) Wi-Fi 256Gb</div>
+                <div class="product-price">522 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/kitfort coffee.webp" alt=""></div>
+                <div class="product-name">Kitfort КТ-7374</div>
+                <div class="product-price">331 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="75%" src="images/iphone.webp" alt=""></div>
+                <div class="product-name">iPhone 17 Pro 256GB</div>
+                <div class="product-price">861 899 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/notebook asus.webp" alt=""></div>
+                <div class="product-name">ASUS Vivobook 15.6"</div>
+                <div class="product-price">314 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/tv samsung.jpg" alt=""></div>
+                <div class="product-name">Samsung UE75DU8000UXRU, 75"</div>
+                <div class="product-price">1 351 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="65%" src="images/sony headset.webp" alt=""></div>
+                <div class="product-name">Sony WH-1000XM6</div>
+                <div class="product-price">240 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/lg freeze.webp" alt=""></div>
+                <div class="product-name">LG GA-B509MLSL</div>
+                <div class="product-price">384 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/ps5.webp" alt=""></div>
+                <div class="product-name">PlayStation 5 Slim 1Tb</div>
+                <div class="product-price">359 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/bosch wash.webp" alt=""></div>
+                <div class="product-name">Bosch WAN24200ME</div>
+                <div class="product-price">379 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/apple watch se 4.webp" alt=""></div>
+                <div class="product-name">Apple Watch SE 3 40 mm</div>
+                <div class="product-price">182 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/ipad air m3.webp" alt=""></div>
+                <div class="product-name">Apple iPad Air (M3) Wi-Fi 256Gb</div>
+                <div class="product-price">522 999 ₸</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/kitfort coffee.webp" alt=""></div>
+                <div class="product-name">Kitfort КТ-7374</div>
+                <div class="product-price">331 999 ₸</div>
+            </div>
+        </div>
+    </div>
+        </section>
+        <section>
+        <h2 class="site_section">Соңғы жаңалықтар</h2>
+        <div>
+            <div class="news">
+                    <a class="news_item" href="https://3dnews.ru/1132095/obzor-cbr-qtm1500t-4f-lcuc" target="_blank"><img class="news_item_img" width="150px" height="150px" src="images/sm.cover.800.jpg" alt=""><p class="news_item_n">CBR QTM-1500T-4F-LCUC ups шолуы</p></a>
+                    <a class="news_item" href="https://3dnews.ru/1136118/entuziast-podnyal-do-800-vtmoshchnost-asus-rog-astral-lc-geforce-rtx-5090-prishlos-porabotat-payalnikom" target="_blank"><img class="news_item_img" width="150px" height="150px" src="images/asus_1.jpg" alt=""><p class="news_item_n">Энтузиаст Asus ROG Astral LC GeForce RTX 5090 қуатын 800 ваттға дейін көтерді-мен дәнекерлеу үтігімен жұмыс істеуге тура келді</p></a>
+                    <a class="news_item" href="https://3dnews.ru/1136119/smes-iphone-air-i-google-pixel-predstavlen-smartfon-realme-16-s-chipom-dimensity-6400-turbo-i-batareey-na-7000-mach" target="_blank"><img class="news_item_img" width="150px" height="150px" src="images/realme16.webp" alt=""><p class="news_item_n">IPhone air және Google Pixel қоспасы: Dimensity 6400 Turbo чипі және 7000 мА·сағ батареясы бар Realme 16 смартфоны ұсынылды</p></a>
+                    <a class="news_item" href="https://3dnews.ru/1136105/defitsit-diktuet-prioriteti-apple-sosredotochitsya-na-samih-dorogih-iphone-v-etom-godu" target="_blank"><img class="news_item_img" width="150px" height="150px" src="images/iphone_18.jpg" alt=""><p class="news_item_n">Тапшылық басымдықтарды белгілейді: Apple осы жылы ең қымбат iPhone-ға назар аударады</p></a>
+            </div>
+        </div>
+        </section>
+        <section class="how-works">
+            <h2 class="site_section">Біздің сайт қалай жұмыс істейді?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                        <h3>Іздеу және салыстыру</h3>
+                        <p>X - Katalog-интернет-дүкендерде тауарларды іздеуге және бағаларды салыстыруға арналған көпфункционалды қызмет. Ол тауар санаттарының кең ауқымын қамтиды: электроника, компьютерлер, Тұрмыстық техника, автокөлік құралдары, жөндеу және құрылыс жабдықтары, туристік жабдықтар, балаларға арналған тауарлар және т.б.</p>
+                    </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚙️</div>
+                        <h3>Ақылды құралдар</h3>
+                        <p>Өз таңдауын әлі шешпегендер үшін әр бөлімде пайдалы сүзгілер және тауарларды бір-бірімен салыстыру мүмкіндігі бар. Қажетті бөлімдерді де, белгілі бір заттарды да атауы бойынша іздеуге мүмкіндік беретін ыңғайлы мәтіндік іздеу бар.</p>
+                    </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                        <h3>Кең қамту</h3>
+                        <p>X-Katalog жүйесі 1,5 миллион өнімі бар 3000-нан астам дүкенді қамтиды, олардың деректері үнемі жаңартылып отырады. Осының арқасында сіз қолайлы өнімді таңдап қана қоймай, оны ең тиімді шарттармен сатып ала аласыз!</p>
+                    </div>
+            </div>
+        </section>
+        <hr>
+        <h2></h2>
+        </div>
+    </main>
+    <footer>
+    <div class="footer-container">
+        <div class="footer-section_about-us">
+            <h2>Біз туралы</h2>
+            <a class="footer_link" href="">Біздің байланыстар</a>
+            <a class="footer_link" href="">Құпиялылық саясаты</a>
+        </div>
+        <div class="footer-section_other-countries">
+            <h2>Басқа елдер</h2>
+            <a class="footer_link" href="index_ru.html">Ресей</a>
+            <a class="footer_link" href="index_by.html">Беларусь</a>
+        </div>
+    </div>
+    <hr>
+    <div class="copyright">
+        <h4>© 2026 Барлық құқықтар қорғалған.</h4>
+    </div>
+</footer>
+</body>
+</html>

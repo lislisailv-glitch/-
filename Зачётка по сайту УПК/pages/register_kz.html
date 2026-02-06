@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тіркеу | X-Katalog</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="header_nav">
+            <div class="logo_and_name">
+                <img src="" alt=""><img class="logo" src="../images/logo 32px.png" alt="">
+                <a class="name_site" href="../index_kz.html"><h1>X-Katalog</h1></a>
+            </div>
+            <div class="search-wrapper">
+                <input class="search_header" placeholder="Өнімді табыңыз" type="search">
+                <button class="button_search"><img src="../images/find.png" alt="Поиск"></button>
+            </div>
+            <a class="link_header" href=""><b>Қажетті тізім</b></a>
+            <a class="link_header" href=""><b>Салыстыру</b></a>
+            <a class="link_header" href="forms_kz.html"><b>Профиль</b></a>
+        </nav>
+    </header>
+    <main>
+        <section class="auth-section">
+            <div class="auth-container">
+                <a href="forms_kz.html" class="back-link">← Таңдауға оралу</a>
+                <h2 class="auth-title">Тіркелгі жасау</h2>
+                <form action="../index_kz.html" method="GET">
+                    <div class="form-group">
+                        <label class="form-label" for="name">Аты:</label>
+                        <input class="form-input" type="text" id="name" name="name" placeholder="Сіздің атыңыз" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email:</label>
+                        <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="password">Құпия сөз:</label>
+                        <input class="form-input" type="password" id="password" name="password" placeholder="Құпия сөзді ойлап табыңыз" required minlength="6">
+                        <small style="color: #666; font-size: 13px; display: block; margin-top: 5px;">Кемінде 6 таңба</small>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="confirm">Құпия сөзді растаңыз:</label>
+                        <input class="form-input" type="password" id="confirm" name="confirm" placeholder="Құпия сөзді қайталаңыз" required>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <input type="checkbox" id="terms" class="form-checkbox" required>
+                        <label for="terms" class="form-checkbox-label">
+                            Мен келісемін <a href="">пайдалану шарттары</a> и <a href="">құпиялылық саясаты</a>
+                        </label>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <input type="checkbox" id="newsletter" class="form-checkbox" checked>
+                        <label for="newsletter" class="form-checkbox-label">
+                            Жеңілдіктер мен акциялар туралы жаңалықтар алыңыз
+                        </label>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="form-btn btn-primary">Тіркелу</button>
+                        <button type="reset" class="form-btn btn-secondary">Тазалау</button>
+                    </div>
+                    <div class="form-link">
+                        Есептік жазба бар ма? <a href="login_kz.html">Кіру</a>
+                    </div>
+                </form>
+                <div style="margin-top: 30px; padding: 15px; background: rgba(76, 175, 80, 0.1); border-radius: 8px; text-align: center;">
+                    <p style="margin: 0; color: #666; font-size: 14px;">
+                        <strong>Көрсету үшін:</strong> кез келген деректерді толтырыңыз<br>
+                        Тіркелгеннен кейін басты бетке оралыңыз
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <div class="footer-container">
+            <div class="footer-section_about-us">
+                <h2>Біз туралы</h2>
+                <a class="footer_link" href="">Біздің байланыстар</a>
+                <a class="footer_link" href="">Құпиялылық саясаты</a>
+            </div>
+            <div class="footer-section_other-countries">
+                <h2>Басқа елдер</h2>
+                <a class="footer_link" href="../index_ru.html">Ресей</a>
+                <a class="footer_link" href="../index_by.html">Белaрусь</a>
+            </div>
+        </div>
+        <hr>
+        <div class="copyright">
+            <h4>© 2026 Барлық құқықтар қорғалған.</h4>
+        </div>
+    </footer>
+</body>
+</html>

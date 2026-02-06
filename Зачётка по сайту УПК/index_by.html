@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-Katalog.by</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+            <nav class="header_nav">
+                <div class="logo_and_name">
+                    <img src="" alt=""><img class="logo" src="images/logo 32px.png" alt="">
+                    <a class="name_site" href="index_by.html"><h1>X-Katalog</h1></a>
+                </div>
+                <div class="search-wrapper">
+                    <input class="search_header" placeholder="Знайсці тавар" type="search">
+                    <button class="button_search"><img src="images/find.png" alt="Поиск"></button>
+                </div>
+                <a class="link_header" href=""><b>Спіс жаданага</b></a>
+                <a class="link_header" href=""><b>Параўнанне</b></a>
+                <a class="link_header" href="pages/forms_by.html"><b>Профіль</b></a>
+            </nav>
+    </header>
+    <main>
+        <div class="container"> 
+        <section class="categories-rec">
+                <h2 class="site_section"><b>Папулярныя катэгорыі</b></h2>
+                <div class="categories-container">
+                <div class="categories-block">
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/tvs.webp" alt="Телевизоры"><span class="category-name">Тэлевізар</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px"  src="images/phones.webp" alt="Смартфоны"><span class="category-name">Смартфоны</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px"  src="images/gpus.webp" alt="Видеокарты"><span class="category-name">Відэакарты</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/wash.jpg" alt="Стиральные машины"><span class="category-name">Пральныя машыны</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/ups.webp" alt="ИБП"><span class="category-name">КБХ</span></a>
+                </div>
+                <div class="categories-block">
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px"  src="images/cpus.webp" alt="Процессоры"><span class="category-name">Працэсар</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/motherboard.webp" alt="Материнские платы"><span class="category-name">Матчыны платы</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/laptops.webp" alt="Ноутбуки"><span class="category-name">Ноўтбукі</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/teapot.webp" alt="Чайники"><span class="category-name">Чайнік</span></a>
+                    <a class="cat" href="pages/catalog.html"><img class="category-item" width="250px" height="250px" src="images/smartwatch.webp" alt="Смарт-часы"><span class="category-name">Смарт-гадзіны</span></a>
+                </div>
+                </div>
+        </section>
+    </div>
+        <section>
+        <div class="section-title-wrapper">
+        <h2 class="site_section">Папулярнае зараз</h2>
+                <span class="music-hint" onclick="this.classList.add('hidden');
+                    document.getElementById('musicControls').style.display='flex';
+                    document.getElementById('bgMusic').play();">[click to me]</span>
+                <div class="music-controls" id="musicControls" style="display:none">
+                <button class="music-button" onclick="document.getElementById('bgMusic').play()">▶️</button>
+                <button class="music-button" onclick="document.getElementById('bgMusic').pause()">⏸️</button>
+                <button class="music-button" onclick="document.getElementById('bgMusic').pause(); document.getElementById('bgMusic').currentTime=0;">⏹️</button>
+                <audio id="bgMusic" loop>
+                <source src="music/secret.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+        </div>
+        <div class="carousel">
+        <div class="track">
+            <div class="product">
+                <div class="product-img"><img width="75%" src="images/iphone.webp" alt=""></div>
+                <div class="product-name">iPhone 17 Pro 256GB</div>
+                <div class="product-price">4 870 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/notebook asus.webp" alt=""></div>
+                <div class="product-name">ASUS Vivobook 15.6"</div>
+                <div class="product-price">1 779 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/tv samsung.jpg" alt=""></div>
+                <div class="product-name">Samsung UE75DU8000UXRU, 75"</div>
+                <div class="product-price">7 635 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="65%" src="images/sony headset.webp" alt=""></div>
+                <div class="product-name">Sony WH-1000XM6</div>
+                <div class="product-price">1 359 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/lg freeze.webp" alt=""></div>
+                <div class="product-name">LG GA-B509MLSL</div>
+                <div class="product-price">2 172 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/ps5.webp" alt=""></div>
+                <div class="product-name">PlayStation 5 Slim 1Tb</div>
+                <div class="product-price">2 034 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/bosch wash.webp" alt=""></div>
+                <div class="product-name">Bosch WAN24200ME</div>
+                <div class="product-price">2 146 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/apple watch se 4.webp" alt=""></div>
+                <div class="product-name">Apple Watch SE 3 40 mm</div>
+                <div class="product-price">1 030 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/ipad air m3.webp" alt=""></div>
+                <div class="product-name">Apple iPad Air (M3) Wi-Fi 256Gb</div>
+                <div class="product-price">2 952 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/kitfort coffee.webp" alt=""></div>
+                <div class="product-name">Kitfort КТ-7374</div>
+                <div class="product-price">1 873 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="75%" src="images/iphone.webp" alt=""></div>
+                <div class="product-name">iPhone 17 Pro 256GB</div>
+                <div class="product-price">4 870 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/notebook asus.webp" alt=""></div>
+                <div class="product-name">ASUS Vivobook 15.6"</div>
+                <div class="product-price">1 779 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/tv samsung.jpg" alt=""></div>
+                <div class="product-name">Samsung UE75DU8000UXRU, 75"</div>
+                <div class="product-price">7 635 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="65%" src="images/sony headset.webp" alt=""></div>
+                <div class="product-name">Sony WH-1000XM6</div>
+                <div class="product-price">1 359 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/lg freeze.webp" alt=""></div>
+                <div class="product-name">LG GA-B509MLSL</div>
+                <div class="product-price">2 172 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/ps5.webp" alt=""></div>
+                <div class="product-name">PlayStation 5 Slim 1Tb</div>
+                <div class="product-price">2 034 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/bosch wash.webp" alt=""></div>
+                <div class="product-name">Bosch WAN24200ME</div>
+                <div class="product-price">2 146 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/apple watch se 4.webp" alt=""></div>
+                <div class="product-name">Apple Watch SE 3 40 mm</div>
+                <div class="product-price">1 030 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/ipad air m3.webp" alt=""></div>
+                <div class="product-name">Apple iPad Air (M3) Wi-Fi 256Gb</div>
+                <div class="product-price">2 952 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/kitfort coffee.webp" alt=""></div>
+                <div class="product-name">Kitfort КТ-7374</div>
+                <div class="product-price">1 873 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="75%" src="images/iphone.webp" alt=""></div>
+                <div class="product-name">iPhone 17 Pro 256GB</div>
+                <div class="product-price">4 870 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/notebook asus.webp" alt=""></div>
+                <div class="product-name">ASUS Vivobook 15.6"</div>
+                <div class="product-price">1 779 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/tv samsung.jpg" alt=""></div>
+                <div class="product-name">Samsung UE75DU8000UXRU, 75"</div>
+                <div class="product-price">7 635 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="65%" src="images/sony headset.webp" alt=""></div>
+                <div class="product-name">Sony WH-1000XM6</div>
+                <div class="product-price">1 359 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/lg freeze.webp" alt=""></div>
+                <div class="product-name">LG GA-B509MLSL</div>
+                <div class="product-price">2 172 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/ps5.webp" alt=""></div>
+                <div class="product-name">PlayStation 5 Slim 1Tb</div>
+                <div class="product-price">2 034 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/bosch wash.webp" alt=""></div>
+                <div class="product-name">Bosch WAN24200ME</div>
+                <div class="product-price">2 146 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/apple watch se 4.webp" alt=""></div>
+                <div class="product-name">Apple Watch SE 3 40 mm</div>
+                <div class="product-price">1 030 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="85%" src="images/ipad air m3.webp" alt=""></div>
+                <div class="product-name">Apple iPad Air (M3) Wi-Fi 256Gb</div>
+                <div class="product-price">2 952 Br</div>
+            </div>
+            <div class="product">
+                <div class="product-img"><img width="100%" src="images/kitfort coffee.webp" alt=""></div>
+                <div class="product-name">Kitfort КТ-7374</div>
+                <div class="product-price">1 873 Br</div>
+            </div>
+        </div>
+    </div>
+        </section>
+        <section>
+        <h2 class="site_section">Апошнія навіны</h2>
+        <div>
+            <div class="news">
+                    <a class="news_item" href="https://3dnews.ru/1132095/obzor-cbr-qtm1500t-4f-lcuc" target="_blank"><img class="news_item_img" width="150px" height="150px" src="images/sm.cover.800.jpg" alt=""><p class="news_item_n">CBR QTM-1500T-4F-LCUC агляд</p></a>
+                    <a class="news_item" href="https://3dnews.ru/1136118/entuziast-podnyal-do-800-vtmoshchnost-asus-rog-astral-lc-geforce-rtx-5090-prishlos-porabotat-payalnikom" target="_blank"><img class="news_item_img" width="150px" height="150px" src="images/asus_1.jpg" alt=""><p class="news_item_n">Энтузіяст падняў да 800 Вт магутнасць Asus ROG Astral LC GeForce RTX 5090-прыйшлося папрацаваць паяльнікам</p></a>
+                    <a class="news_item" href="https://3dnews.ru/1136119/smes-iphone-air-i-google-pixel-predstavlen-smartfon-realme-16-s-chipom-dimensity-6400-turbo-i-batareey-na-7000-mach" target="_blank"><img class="news_item_img" width="150px" height="150px" src="images/realme16.webp" alt=""><p class="news_item_n">Сумесь iPhone Air і Google Pixel: прадстаўлены смартфон Realme 16 з чыпам Dimensity 6400 Turbo і батарэяй на 7000 мА * г</p></a>
+                    <a class="news_item" href="https://3dnews.ru/1136105/defitsit-diktuet-prioriteti-apple-sosredotochitsya-na-samih-dorogih-iphone-v-etom-godu" target="_blank"><img class="news_item_img" width="150px" height="150px" src="images/iphone_18.jpg" alt=""><p class="news_item_n">Дэфіцыт дыктуе прыярытэты: Apple засяродзіцца на самых дарагіх iPhone ў гэтым годзе</p></a>
+            </div>
+        </div>
+        </section>
+        <section class="how-works">
+            <h2 class="site_section">Як працуе наш сайт?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                        <h3>Пошук і параўнанне</h3>
+                        <p>X-Katalog-шматфункцыянальны сэрвіс для пошуку тавараў у інтэрнэт-крамах і параўнання коштаў. Ён ахоплівае шырокі спектр таварных катэгорый: электроніку, кампутары, бытавую тэхніку, автотовары, абсталяванне для рамонту і будаўніцтва, турыстычнае рыштунак, Тавары для дзяцей і многае іншае.</p>
+                    </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚙️</div>
+                        <h3>Разумныя інструменты</h3>
+                        <p>Для тых, хто яшчэ не вызначыўся са сваім выбарам, у кожным раздзеле ёсць карысныя фільтры і магчымасць параўноўваць тавары адзін з адным. Даступны зручны тэкставы пошук, які дазваляе шукаць як патрэбныя раздзелы, так і канкрэтныя тавары па назве.</p>
+                    </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                        <h3>Шырокае пакрыццё</h3>
+                        <p>Сістэма X-Katalog ўключае ў сябе больш за 3000 крам з 1,5 мільёнамі тавараў, дадзеныя аб якіх пастаянна абнаўляюцца. Дзякуючы гэтаму вы зможаце не толькі выбраць прыдатны тавар, але і набыць яго на самых выгадных умовах!</p>
+                    </div>
+            </div>
+        </section>
+        <hr>
+        <h2></h2>
+        </div>
+    </main>
+    <footer>
+    <div class="footer-container">
+        <div class="footer-section_about-us">
+            <h2>Пра нас</h2>
+            <a class="footer_link" href="">Нашы кантакты</a>
+            <a class="footer_link" href="">Палітыка прыватнасці</a>
+        </div>
+        <div class="footer-section_other-countries">
+            <h2>Іншыя краіны</h2>
+            <a class="footer_link" href="index_kz.html">Казахстан</a>
+            <a class="footer_link" href="index_ru.html">Расія</a>
+        </div>
+    </div>
+    <hr>
+    <div class="copyright">
+        <h4>© 2026 Усе правы абаронены.</h4>
+    </div>
+</footer>
+</body>
+</html>

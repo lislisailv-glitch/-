@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход | X-Katalog</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="header_nav">
+            <div class="logo_and_name">
+                <img src="" alt=""><img class="logo" src="../images/logo 32px.png" alt="">
+                <a class="name_site" href="../index_ru.html"><h1>X-Katalog</h1></a>
+            </div>
+            <div class="search-wrapper">
+                <input class="search_header" placeholder="Найти товар" type="search">
+                <button class="button_search"><img src="../images/find.png" alt="Поиск"></button>
+            </div>
+            <a class="link_header" href=""><b>Список желаемого</b></a>
+            <a class="link_header" href=""><b>Сравнения</b></a>
+            <a class="link_header" href="forms_ru.html"><b>Профиль</b></a>
+        </nav>
+    </header>
+    <main>
+        <section class="auth-section">
+            <div class="auth-container">
+                <a href="forms.html" class="back-link">← Назад к выбору</a>
+                <h2 class="auth-title">Вход в аккаунт</h2>
+                <form action="../index_ru.html" method="GET">
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email:</label>
+                        <input class="form-input" type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="password">Пароль:</label>
+                        <input class="form-input" type="password" id="password" name="password" placeholder="Введите пароль" required>
+                    </div>
+                    <div style="margin-bottom: 20px;">
+                        <input type="checkbox" id="remember" class="form-checkbox">
+                        <label for="remember" class="form-checkbox-label">Запомнить меня</label>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" class="form-btn btn-primary">Войти</button>
+                        <button type="reset" class="form-btn btn-secondary">Очистить</button>
+                    </div>
+                    <div class="form-link">
+                        Нет аккаунта? <a href="register.html">Зарегистрируйтесь</a><br>
+                        <a href="forgotyourpassword.html" style="font-size: 14px;">Забыли пароль?</a>
+                    </div>
+                </form>
+                <div style="margin-top: 30px; padding: 15px; background: rgba(76, 175, 80, 0.1); border-radius: 8px; text-align: center;">
+                    <p style="margin: 0; color: #666; font-size: 14px;">
+                        <strong>Для демонстрации:</strong> используйте любые данные<br>
+                        После входа вернётесь на главную страницу
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <div class="footer-container">
+            <div class="footer-section_about-us">
+                <h2>О нас</h2>
+                <a class="footer_link" href="">Наши контакты</a>
+                <a class="footer_link" href="">Политика конфиденциальности</a>
+            </div>
+            <div class="footer-section_other-countries">
+                <h2>Другие страны</h2>
+                <a class="footer_link" href="../index_kz.html">Казахстан</a>
+                <a class="footer_link" href="../index_by.html">Белорусь</a>
+            </div>
+        </div>
+        <hr>
+        <div class="copyright">
+            <h4>© 2026 Все права защищены.</h4>
+        </div>
+    </footer>
+</body>
+</html>
